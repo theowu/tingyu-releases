@@ -1,8 +1,8 @@
 {
-    "versionCode":  45,
-    "versionName":  "1.4.3",
-    "apkUrl":  "https://github.com/theowu/tingyu-releases/raw/main/update/tingyu-1.4.3-7e894ea7.apk",
-    "size":  83174022,
-    "sha256":  "7e894ea718e19772edeffb9f1a476f6d868a9c7d21fee9c0a1a5caf8b831f30c",
-    "notes":  "通讯录首次进入不再闪烁；修复 1.4.1 检查更新报错；检查更新支持 CloudBase + GitHub 双源。"
+  "versionCode": 45,
+  "versionName": "1.4.3",
+  "apkUrl": "https://github.com/theowu/tingyu-releases/releases/download/v1.4.3/tingyu-1.4.3-7e894ea7.apk",
+  "size": 83174022,
+  "sha256": "7e894ea718e19772edeffb9f1a476f6d868a9c7d21fee9c0a1a5caf8b831f30c",
+  "notes": "- 版本管理工具升级\n- 修复雨聊通讯录加载bug"
 }
