@@ -1,0 +1,8 @@
+{
+    "versionCode":  44,
+    "versionName":  "1.4.2",
+    "apkUrl":  "https://github.com/theowu/tingyu-releases/releases/download/v1.4.2/tingyu-1.4.2-ddbb0be4.apk",
+    "size":  83172358,
+    "sha256":  "ddbb0be4263a727909e04827a71d219ad47b430548413241d273ed375e1a95a0",
+    "notes":  "修复检查更新报错（cannot set request property after connection is made）；更新源支持备用地址，主源不可用时自动切换。"
+}
