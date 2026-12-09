@@ -1,8 +1,8 @@
 {
-  "versionCode": 45,
-  "versionName": "1.4.3",
-  "apkUrl": "https://github.com/theowu/tingyu-releases/releases/download/v1.4.3/tingyu-1.4.3-7e894ea7.apk",
-  "size": 83174022,
-  "sha256": "7e894ea718e19772edeffb9f1a476f6d868a9c7d21fee9c0a1a5caf8b831f30c",
-  "notes": "- 版本管理工具升级\n- 修复雨聊通讯录加载bug"
+  "versionCode": 46,
+  "versionName": "1.4.4",
+  "apkUrl": "https://github.com/theowu/tingyu-releases/releases/download/v1.4.4/tingyu-1.4.4-5c7c8064.apk",
+  "size": 83173934,
+  "sha256": "5c7c8064b5f82aef35400f9eda299e23a23be3929aceac5cbbea39b12dbb24c3",
+  "notes": "检查更新主源迁移至 GitHub Releases，应用内更新不再依赖 CloudBase"
 }
